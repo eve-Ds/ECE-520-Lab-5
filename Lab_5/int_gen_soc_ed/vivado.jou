@@ -1,0 +1,98 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed Dec 16 19:42:58 2026
+# Process ID: 13688
+# Current directory: C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent3256 C:\Users\domev\ECE520\Lab_5\int_gen_soc_ed\int_gen_soc_ed.xpr
+# Log file: C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/vivado.log
+# Journal file: C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed\vivado.jou
+# Running On: eves, OS: Windows, CPU Frequency: 2918 MHz, CPU Physical cores: 14, Host memory: 34014 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:interrupt_generator:1.0 interrupt_generator_0
+endgroup
+delete_bd_objs [get_bd_cells interrupt_generator_0]
+regenerate_bd_layout
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:interrupt_generator:1.0 interrupt_generator_0
+endgroup
+ipx::edit_ip_in_project -upgrade true -name interrupt_generator_v1_0_project -directory C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.tmp/interrupt_generator_v1_0_project c:/Users/domev/ECE520/Lab_5/ip_repo/interrupt_generator_1_0/component.xml
+update_compile_order -fileset sources_1
+ipx::merge_project_changes ports [ipx::current_core]
+ipx::merge_project_changes files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+set_property core_revision 6 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Users/domev/ECE520/Lab_5/ip_repo
+delete_bd_objs [get_bd_cells interrupt_generator_0]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:interrupt_generator:1.0 interrupt_generator_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (50 MHz)} Clk_slave {Auto} Clk_xbar {/processing_system7_0/FCLK_CLK0 (50 MHz)} Master {/processing_system7_0/M_AXI_GP0} Slave {/interrupt_generator_0/S00_AXI} ddr_seg {Auto} intc_ip {/ps7_0_axi_periph} master_apm {0}}  [get_bd_intf_pins interrupt_generator_0/S00_AXI]
+regenerate_bd_layout
+connect_bd_net [get_bd_pins processing_system7_0/IRQ_F2P] [get_bd_pins interrupt_generator_0/int_out]
+validate_bd_design
+make_wrapper -files [get_files C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd] -top
+add_files -norecurse c:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.gen/sources_1/bd/int_gen_bd_ed/hdl/int_gen_bd_ed_wrapper.v
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_bd_ed_wrapper.xsa
+ipx::edit_ip_in_project -upgrade true -name interrupt_generator_v1_0_project -directory C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.tmp/interrupt_generator_v1_0_project c:/Users/domev/ECE520/Lab_5/ip_repo/interrupt_generator_1_0/component.xml
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/domev/ECE520/Lab_5/ip_repo/interrupt_generator_1_0/hdl/tb_interrupt_generator_v1_0.v w ]
+add_files -fileset sim_1 C:/Users/domev/ECE520/Lab_5/ip_repo/interrupt_generator_1_0/hdl/tb_interrupt_generator_v1_0.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+set_property source_mgmt_mode All [current_project]
+launch_simulation
+launch_simulation
+launch_simulation
+set_property library xil_defaultlib [get_files]
+launch_simulation
+source tb_interrupt_generator_v1_0.tcl
+save_wave_config {c:/users/domev/ece520/lab_5/int_gen_soc_ed/int_gen_soc_ed.tmp/interrupt_generator_v1_0_project/tb_interrupt_generator_v1_0_behav.wcfg}
+add_files -fileset sim_1 -norecurse c:/users/domev/ece520/lab_5/int_gen_soc_ed/int_gen_soc_ed.tmp/interrupt_generator_v1_0_project/tb_interrupt_generator_v1_0_behav.wcfg
+set_property xsim.view c:/users/domev/ece520/lab_5/int_gen_soc_ed/int_gen_soc_ed.tmp/interrupt_generator_v1_0_project/tb_interrupt_generator_v1_0_behav.wcfg [get_filesets sim_1]
+ipx::merge_project_changes files [ipx::current_core]
+set_property core_revision 7 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+upgrade_ip -vlnv xilinx.com:user:interrupt_generator:1.0 [get_ips  int_gen_bd_ed_interrupt_generator_0_2] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips int_gen_bd_ed_interrupt_generator_0_2] -no_script -sync -force -quiet
+generate_target all [get_files  C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd]
+catch { config_ip_cache -export [get_ips -all int_gen_bd_ed_interrupt_generator_0_2] }
+catch { config_ip_cache -export [get_ips -all int_gen_bd_ed_auto_pc_0] }
+export_ip_user_files -of_objects [get_files C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd]
+launch_runs int_gen_bd_ed_interrupt_generator_0_2_synth_1 -jobs 12
+wait_on_run int_gen_bd_ed_interrupt_generator_0_2_synth_1
+export_simulation -of_objects [get_files C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.srcs/sources_1/bd/int_gen_bd_ed/int_gen_bd_ed.bd] -directory C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.ip_user_files -ipstatic_source_dir C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.cache/compile_simlib/modelsim} {questa=C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.cache/compile_simlib/questa} {riviera=C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.cache/compile_simlib/riviera} {activehdl=C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_soc_ed.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+report_ip_status -name ip_status 
+validate_bd_design -force
+save_bd_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/domev/ECE520/Lab_5/int_gen_soc_ed/int_gen_bd_ed_wrapper.xsa

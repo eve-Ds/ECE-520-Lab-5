@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+PASS: cleared.
+PASS: Interrupt assereted for event enabled
+PASS: only one event detected
+PASS: int_out remains high until cleared.
+PASS: int_out cleared by int_clr.
+PASS: int_en = 0, no interrupt generated
+$finish called at time : 420 ns : File "C:/Users/domev/ECE520/Lab_5/int_gen_ed/int_gen_ed.srcs/sim_1/new/tb_interrupt_generator.v" Line 126
