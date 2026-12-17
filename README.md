@@ -1,5 +1,5 @@
 # ECE-520-Lab-5
-
+-----------------------------------------------------------------
 # Overview
 In this lab, students will design, integrate, and verify a custom AXI4-Lite peripheral in a Zynq SoC System that generates interrupts. A custom AXI IP that contains an interrupt Generator module will be created and will detect an input event that can be cleared by software. 
 # Deisgn Summary
