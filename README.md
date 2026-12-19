@@ -3,7 +3,7 @@
 In this lab, students will design, integrate, and verify a custom AXI4-Lite peripheral in a Zynq SoC System that generates interrupts. A custom AXI IP that contains an interrupt generator module will be created and will detect an input event that can be cleared by software. 
 
 # Design Summary
-
+The ZYNQ7 Processing System was used to communicate with the IP. The IP's int_out port connects to the processors interrupt pot, allowing the processor to respond to interrupt requests. 
 <img width="1401" height="756" alt="ECE520_lab5_blockdiagram" src="https://github.com/user-attachments/assets/6f0f9a93-05cf-461c-8c8e-e7fc5479588d" />
 <img width="2086" height="559" alt="image" src="https://github.com/user-attachments/assets/45a3e42a-e023-479d-9d04-78c02aeb02c1" />
 
@@ -15,6 +15,7 @@ I verified the design by creating testbenches and running simulations. I compare
 <img width="1412" height="869" alt="Screenshot 2026-12-17 005024" src="https://github.com/user-attachments/assets/b2767f6d-729a-435e-980a-bb7b2060cc64" />
 
 <img width="326" height="378" alt="ECE520_lab5_results" src="https://github.com/user-attachments/assets/d565f816-24cd-4d59-9591-ffe4d50ea818" />
+I was able to successfully implement a menu interface that allows the user to control and test the Interrupt Generator IP. 
 
 <img width="1006" height="263" alt="image" src="https://github.com/user-attachments/assets/cbe709cf-5f3e-48b8-8665-79dc7aa521a5" />
 
