@@ -15,6 +15,7 @@ I verified the design by creating testbenches and running simulations. I compare
 <img width="1412" height="869" alt="Screenshot 2026-12-17 005024" src="https://github.com/user-attachments/assets/b2767f6d-729a-435e-980a-bb7b2060cc64" />
 
 <img width="326" height="378" alt="ECE520_lab5_results" src="https://github.com/user-attachments/assets/d565f816-24cd-4d59-9591-ffe4d50ea818" />
+
 I was able to successfully implement a menu interface that allows the user to control and test the Interrupt Generator IP. 
 
 <img width="1006" height="263" alt="image" src="https://github.com/user-attachments/assets/cbe709cf-5f3e-48b8-8665-79dc7aa521a5" />
