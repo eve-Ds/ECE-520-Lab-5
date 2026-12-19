@@ -5,10 +5,14 @@ In this lab, students will design, integrate, and verify a custom AXI4-Lite peri
 # Design Summary
 
 <img width="1401" height="756" alt="ECE520_lab5_blockdiagram" src="https://github.com/user-attachments/assets/6f0f9a93-05cf-461c-8c8e-e7fc5479588d" />
+<img width="2086" height="559" alt="image" src="https://github.com/user-attachments/assets/45a3e42a-e023-479d-9d04-78c02aeb02c1" />
+
 
 # Verification and Results
+I verified the design by creating testbenches and running simulations. I compared the simulation results to the testbench design requirements to verify that the design worked correctly. 
+
 <img width="1437" height="868" alt="Screenshot 2026-12-16 145353" src="https://github.com/user-attachments/assets/66a77461-ecc5-4c17-ba6e-d25ee3a4b601" />
 <img width="1412" height="869" alt="Screenshot 2026-12-17 005024" src="https://github.com/user-attachments/assets/b2767f6d-729a-435e-980a-bb7b2060cc64" />
 <img width="653" height="756" alt="ECE520_lab5_results" src="https://github.com/user-attachments/assets/d565f816-24cd-4d59-9591-ffe4d50ea818" />
+![Uploading image.png…]()
 
-#
