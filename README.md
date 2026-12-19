@@ -5,8 +5,6 @@ In this lab, students will design, integrate, and verify a custom AXI4-Lite peri
 # Design Summary
 The ZYNQ7 Processing System was used to communicate with the IP. The IP's int_out port connects to the processors interrupt port, allowing the processor to respond to interrupt requests. 
 <img width="1401" height="756" alt="ECE520_lab5_blockdiagram" src="https://github.com/user-attachments/assets/6f0f9a93-05cf-461c-8c8e-e7fc5479588d" />
-<img width="2086" height="559" alt="image" src="https://github.com/user-attachments/assets/45a3e42a-e023-479d-9d04-78c02aeb02c1" />
-
 
 # Verification and Results
 I verified the design by creating testbenches and running simulations. I compared the simulation results to the testbench design requirements to verify that the design worked correctly. 
