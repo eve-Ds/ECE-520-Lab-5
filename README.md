@@ -16,8 +16,8 @@ I verified the design by creating testbenches and running simulations. I compare
 
 I was able to successfully implement a menu interface that allows the user to control and test the Interrupt Generator IP. 
 
-<img width="1006" height="263" alt="image" src="https://github.com/user-attachments/assets/cbe709cf-5f3e-48b8-8665-79dc7aa521a5" />
-<img width="2395" height="265" alt="image" src="https://github.com/user-attachments/assets/32b00ad5-0569-401a-b189-3adb0cfaa73e" />
+<img width="503" height="131" alt="image" src="https://github.com/user-attachments/assets/cbe709cf-5f3e-48b8-8665-79dc7aa521a5" />
+<img width="1197" height="132" alt="image" src="https://github.com/user-attachments/assets/32b00ad5-0569-401a-b189-3adb0cfaa73e" />
 
 
 
